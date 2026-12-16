@@ -9,7 +9,7 @@ Przy rozdzielczości **2560 × 1440** i karcie **NVIDIA GeForce RTX 2080 Ti** mo
 - **Ponad 300 FPS** bez shaderów
 Przy rozdzielczości **1920 x 1080** i Procesorem **Intel Core I5-3317U** z integrowaną kartą graficzą możesz oczekiwać:
 - **30-50 FPS** bez shaderów
-Podane wartości są orientacyjne i mogą się różnić w zależności od pozostałych podzespołów oraz ustawień gry
+- Podane wartości są orientacyjne i mogą się różnić w zależności od pozostałych podzespołów oraz ustawień gry
 ## Jak dołączyć?
 1. Pobierz najnowszą wersję KSMP 2.
 2. Uruchom Minecrafta.
