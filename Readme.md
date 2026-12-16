@@ -1,5 +1,5 @@
 # KSMP 2
-Witaj na KSMP 2! Poniżej znajdziesz informację o społeczności wymaganiach i dołączaniu do serwera
+Witaj na KSMP 2 Poniżej znajdziesz informację o społeczności wymaganiach i dołączaniu do serwera
 ## Społeczność i pomoc
 - **Serwer Discord:** [KSMP 2](https://dc.gg/ksmp2)
 - **Pomoc techniczna:** [Utwórz ticket](https://discord.com/channels/1521434020477669477/1521434023149174833)
